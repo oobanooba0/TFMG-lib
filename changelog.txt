@@ -1,0 +1,10 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.5.1
+Date: 2026-08-06
+  Bugfixes:
+    - fixed for_n function always starting back at 1 due to not returning the key when finished iterating.
+---------------------------------------------------------------------------------------------------
+Version: 0.5.0
+Date: 2026-08-06
+  Major Features:
+    - Initial release.

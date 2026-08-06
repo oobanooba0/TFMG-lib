@@ -16,11 +16,12 @@ function TFMG_table.for_n(table, k_storage, n, fcall) --Some part of me thinks i
 
     if k_storage then
       fcall(v, k_storage) --call the function with the paramaters
-    else
-      return --this return means that if the end of the table is hit, the function stops.
+      game.print(k_storage)
+    else --this return means that if the end of the table is hit, the function stops.
+      return k_storage  --we return k_storage, which is nil, so i guess it could just say nil
     end
-
   end
+  return k_storage --we must return the k storage so that the k storage can be updated, the value inside the function is merely a copy
 end
 --remember that k_storage becomes nil if we hit the end of the table
 
