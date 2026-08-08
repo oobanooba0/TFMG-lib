@@ -1,7 +1,7 @@
 ---table.lua contains most functions related to manipulating tables
 local TFMG_table = {}
 
-function TFMG_table.for_n(table, k_storage, n, fcall) --Some part of me thinks i could integrate the key storage handling into this mod, but then again. I probably shouldnt.
+function TFMG_table.for_n(table, k_storage, n, fcall)--iterate a table for N entries and return the place we ended off. roughly analagous to the for_n_from_k function in old Flib
   
   --Start from the beginning if k_storage doesnt exist,
   if k_storage and not table[k_storage] then
